@@ -1,0 +1,9 @@
+{
+  "name": "tests-that-tell-the-truth",
+  "private": true,
+  "type": "module",
+  "description": "The example from the Beyond Code Dojo free session. The CommandLine wrapper follows James Shore's Testing Without Mocks example (MIT, Titanium I.T. LLC).",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  }
+}
