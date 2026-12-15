@@ -4,6 +4,8 @@ The example from the Beyond Code Dojo free session, by [Pakufi](https://pakufi.a
 
 A small login gets a new feature. After three failed attempts, the account locks. We build it together in the session, with the test first. Afterwards, run it yourself.
 
+To try the login without installing anything, [open it in your browser](https://tests-that-tell-the-truth.netlify.app). To run the tests and change the code, follow the steps below.
+
 ## Before you start
 
 You need Node 20 or later and a terminal that runs shell scripts. On Windows, use Git Bash or WSL. There is nothing to install.
