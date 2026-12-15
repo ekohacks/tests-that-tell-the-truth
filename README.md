@@ -2,7 +2,7 @@
 
 The example from the Beyond Code Dojo free session, by [Pakufi](https://pakufi.agency) and [EkoHacks](https://ekohacks.com).
 
-A small login gets a new feature. After three failed attempts, the account locks. Four tests are green and the lock never closes. Run it yourself and find out why.
+A small login gets a new feature. After three failed attempts, the account locks. We build it together in the session, with the test first. Afterwards, run it yourself.
 
 ## Before you start
 
@@ -22,14 +22,14 @@ Each `./step` puts the code at one point of the example and forgets the failed l
 | `./step 2` | The same test, running the real store | 5 pass, 1 fails |
 | `./step 3` | The fix | 6 pass |
 
-At step 1, try to break in. Log in four times with a wrong password, then once with the right one.
+At step 1, use the app as a user would. Log in four times with a wrong password, then once with the right one.
 
 ```
 ./login alice wrong
 ./login alice "correct horse battery staple"
 ```
 
-Then compare `mockAttempts` in `test/app.mocks.test.js` with `failuresFor` in `src/attempt_store.js`. One of them returns a number.
+Is that what you expected? If it is not, compare `mockAttempts` in `test/app.mocks.test.js` with `failuresFor` in `src/attempt_store.js`.
 
 ## Try the next feature yourself
 
