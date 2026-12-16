@@ -2,9 +2,15 @@
 # Usage: ./step 0|1a|1|2|3
 # Puts the code at that point of the example and forgets every failed login.
 # It replaces src/ and test/, so commit your own changes first.
+#        ./step reset
+# Goes back to the very start. It also drops every commit made since the demo-start tag.
 cd "$(dirname "$0")" || exit 1
+if [ "$1" = "reset" ]; then
+  git reset --hard demo-start || exit 1
+  set -- 0
+fi
 dir=$(ls -d steps/"$1"-* 2>/dev/null | head -1)
-[ -z "$1" ] || [ -z "$dir" ] && { echo "Usage: ./step 0|1a|1|2|3"; ls steps; exit 1; }
+[ -z "$1" ] || [ -z "$dir" ] && { echo "Usage: ./step 0|1a|1|2|3|reset"; ls steps; exit 1; }
 rm -rf src test attempts.json
 cp -r "$dir/src" "$dir/test" .
 echo "Now at $dir"
